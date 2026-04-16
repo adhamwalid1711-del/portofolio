@@ -1,0 +1,77 @@
+body{
+    margin: 0;
+}
+h1{
+    background-color: grey;
+    padding: 22px;
+    text-align: center;
+    color: white;
+    margin: 0;
+}
+section.all{
+    font-size: large;
+    text-align: center;
+}
+section.add{
+    font-size: large;
+    text-align: left;
+    width: 80%;
+}
+form{
+    font-size: large;
+    text-align: left;
+    width: 80%;
+    max-width: 500px;
+    
+}
+
+
+
+nav{
+   width: 100%;
+   top: 100px;
+   left: 0;
+   background-color: black;
+   padding: 15px;
+   display: flex;
+   
+}
+nav a{
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+nav a:hover{
+    background-color: gray;
+    padding: 10px;
+}
+img{
+    width: 80%;
+    display: block;
+    margin: auto;
+}
+footer{
+    text-align: center;
+    background-color: gray;
+    color: white;
+    padding: 5px;
+}
+table, td, th {  
+  border: 1px solid;
+  text-align: center;
+}
+
+table {
+  border-collapse: collapse;
+  width: 95%;
+  margin: auto;
+}
+
+th, td {
+  padding: 10px;}
+
+.contact{
+    text-align: center;
+    padding: 15px;
+    margin: auto;
+}
